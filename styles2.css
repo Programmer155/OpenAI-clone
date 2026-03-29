@@ -1,0 +1,364 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, system-ui, sans-serif;
+    background: rgb(253, 253, 253);
+    color: black;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+}
+
+.side-menu {
+    margin-top: 1.5rem;
+    position: fixed;
+    top: 0;
+    left: -250px;
+    /* Hidden off-screen */
+    width: 200px;
+    height: 100%;
+    background-color: white;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+    padding-top: 80px;
+    /* same as header height */
+    transition: left 0.3s ease;
+    z-index: 1100;
+}
+
+
+/* When open */
+
+.side-menu.open {
+    left: 0;
+}
+
+.lightbox {
+    display: none;
+}
+
+.lightbox.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+}
+
+section {
+    display: flex;
+}
+
+.container {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+}
+
+header {
+    padding: 16px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+    width: 100px;
+    font-weight: 700;
+    margin-left: 1.7rem;
+    position: fixed;
+}
+
+.home {
+    font-size: large;
+}
+
+.research {
+    font-size: large;
+    margin-top: 5rem;
+}
+
+.product {
+    font-size: large;
+    margin-top: 5rem;
+}
+
+.company {
+    font-size: large;
+    margin-top: 5rem;
+}
+
+.news {
+    font-size: large;
+    margin-top: 5rem;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.menu {
+    font-size: 24px;
+    color: black;
+    cursor: pointer;
+    margin-left: 67rem;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--text);
+}
+
+.btn.primary {
+    background: black;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn.primary:hover {
+    opacity: 0.9;
+}
+
+.searchbar {
+    margin-left: 27rem;
+    margin-top: 10rem;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 12px;
+    font-weight: 700;
+    color: black;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 600px;
+    background: #f0f0f0;
+    border: 1px solid #d1d5db;
+    border-radius: 1rem;
+    padding: 8px 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: black;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.send-btn {
+    background: #0000006e;
+    border: none;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.send-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(16, 163, 127, 0.4);
+}
+
+.screen2 {
+    margin-top: 17rem;
+}
+
+.img {
+    margin-left: 15rem;
+}
+
+.imgs {
+    margin-left: 3rem;
+}
+
+.container2 {
+    display: flex;
+    width: 600px;
+}
+
+.txt {
+    color: black;
+    font-weight: 100rem;
+    margin-top: 1.2rem;
+    margin-left: 15rem;
+    font-size: 2rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.txt:hover {
+    cursor: pointer;
+}
+
+.img:hover {
+    cursor: pointer;
+}
+
+p {
+    margin-top: 5rem;
+}
+
+.con1 {
+    margin-top: 2rem;
+    display: flex;
+    margin-right: 5rem;
+}
+
+.img1 {
+    margin-left: 18rem;
+}
+
+.img2 {
+    margin-left: 2rem;
+}
+
+h4 {
+    font-weight: 700;
+    margin-top: 1rem;
+    font-size: large;
+    margin-left: 2rem;
+}
+
+p {
+    font-size: large;
+    font-weight: 500;
+    margin-left: 18rem;
+}
+
+
+/* ========== MODERN MOBILE SIDEBAR ========== */
+
+@media (max-width: 768px) {
+    /* Header cleanup */
+    .header-inner {
+        padding: 0 1rem;
+    }
+    .menu {
+        margin-left: 0;
+        font-size: 28px;
+        cursor: pointer;
+    }
+    .btn.primary {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+    /* Sidebar container */
+    .side-menu {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 75%;
+        max-width: 280px;
+        height: 100%;
+        backdrop-filter: blur(15px);
+        background: rgba(255, 255, 255, 0.85);
+        box-shadow: 2px 0 12px rgba(0, 0, 0, 0.2);
+        transition: left 0.35s ease-in-out;
+        padding-top: 100px;
+        z-index: 1100;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .side-menu.open {
+        left: 0;
+    }
+    /* Sidebar links */
+    .side-menu ul {
+        list-style: none;
+        padding: 0 2rem;
+    }
+    .side-menu ul li {
+        margin-bottom: 1.5rem;
+    }
+    .side-menu ul li a {
+        text-decoration: none;
+        color: black;
+        font-size: 1.1rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.3s ease;
+    }
+    .side-menu ul li a:hover {
+        color: #008170;
+        transform: translateX(5px);
+    }
+    /* Overlay behind sidebar */
+    .lightbox {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 1000;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+    }
+    .lightbox.show {
+        opacity: 1;
+        pointer-events: auto;
+    }
+    /* Hero Section Adjustments */
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .searchbar {
+        margin: 8rem auto 0;
+    }
+    .hero h1 {
+        font-size: 32px;
+    }
+    .search-box {
+        width: 90%;
+    }
+    /* General content spacing */
+    .img,
+    .txt,
+    .img1,
+    .img2,
+    p,
+    h4 {
+        margin-left: 0;
+        text-align: center;
+    }
+    .container2,
+    .screen3 {
+        flex-direction: column;
+        align-items: center;
+    }
+}

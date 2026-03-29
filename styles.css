@@ -1,0 +1,522 @@
+/* ===== RESET & BASE ===== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    font-family: Inter, system-ui, sans-serif;
+    background: rgb(253, 253, 253);
+    color: black;
+    min-height: 100vh;
+    margin: 0;
+    padding-top: 80px;
+    overflow-x: hidden;
+}
+
+
+/* ===== HEADER ===== */
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 10px 20px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.lightbox {
+    display: none;
+}
+
+.lightbox.show {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 998;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 20px;
+}
+
+.menu {
+    font-size: 24px;
+    color: black;
+    cursor: pointer;
+    display: none;
+    /* hidden on large screens */
+}
+
+.btn.primary {
+    background: black;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 1rem;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.btn.primary:hover {
+    opacity: 0.9;
+}
+
+
+/* ===== SIDE MENU ===== */
+
+.side-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 220px;
+    height: 100%;
+    background-color: white;
+    padding-top: 80px;
+    transition: left 0.3s ease;
+    z-index: 999;
+}
+
+.side-menu.open {
+    left: 0;
+}
+
+.side-menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.side-menu li {
+    margin: 2rem 1rem;
+    font-size: 18px;
+}
+
+.side-menu a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.side-menu a:hover {
+    color: #555;
+}
+
+
+/* ===== HERO ===== */
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-top: 10rem;
+    padding: 0 1rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 600px;
+    background: #f0f0f0;
+    border: 1px solid #d1d5db;
+    border-radius: 1rem;
+    padding: 8px 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-box input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.send-btn {
+    background: #0000006e;
+    border: none;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.send-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(16, 163, 127, 0.4);
+}
+
+
+/* ===== SCREEN 2 ===== */
+
+.screen2 {
+    margin-top: 25rem;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.container2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-left: 250px;
+    gap: 1.5rem;
+}
+
+.container2 img {
+    width: 100%;
+    max-width: 700px;
+    border-radius: 0.5rem;
+}
+
+.imgs {
+    width: 300px;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.txt {
+    color: black;
+    font-weight: 700;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+
+/* ===== SCREEN 3 ===== */
+
+.screen3 {
+    margin-top: 6rem;
+}
+
+.screen3 p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.conx {
+    gap: 2rem;
+}
+
+.con1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.con2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.con3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.conx img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+h4 {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-top: 0.8rem;
+}
+
+.open-lightbox {
+    display: block;
+}
+
+.con5 {
+    display: flex;
+    padding-left: 250px;
+    gap: 1rem;
+}
+
+
+/* ===== MEDIA QUERIES ===== */
+
+.screen4 p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.screen4 p2 {
+    font-size: 1.5rem;
+}
+
+.con4 {
+    display: flex;
+    padding-left: 230px;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.con4 img {
+    display: flex;
+    width: 350px;
+    height: 400px;
+    display: block;
+    border-radius: 0.5rem;
+}
+
+.con5 img {
+    border-radius: 0.2rem;
+}
+
+.screen5 p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.screen5 p3 {
+    display: block;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+}
+
+.screen5 p4 {
+    display: block;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.con6 {
+    display: flex;
+    gap: 1rem;
+    padding-left: 230px;
+}
+
+.screen6 p {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 4rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.screen6 p4 {
+    display: block;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.screen6 p5 {
+    display: block;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.con7 {
+    width: 1045px;
+    height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f5;
+    margin-left: 230px;
+    border-radius: 0.5rem;
+    margin-top: 10rem;
+    margin-bottom: 10rem;
+}
+
+.con8 {
+    align-self: center;
+}
+
+.screen7 p6 {
+    color: black;
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.dbtn {
+    margin-top: 2rem;
+    size: 5rem;
+    border-radius: 1.5rem;
+    width: 110px;
+    height: 40px;
+    background-color: #eeeeee;
+    border: none;
+    transition: all 0.5s ease;
+}
+
+.dbtn:hover {
+    background-color: #d4d3d3;
+    cursor: pointer;
+}
+
+.btnd {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Medium screens (tablets) */
+
+@media (max-width: 992px) {
+    .side-menu {
+        left: -250px;
+    }
+    .menu {
+        display: block;
+        /* show menu icon */
+    }
+    .btn.primary {
+        /* display: none; */
+    }
+    .hero h1 {
+        font-size: 2rem;
+    }
+    .search-box {
+        max-width: 90%;
+    }
+    .container2 {
+        padding: 0;
+    }
+    .screen7 {
+        padding: 0;
+    }
+}
+
+
+/* Small screens (phones) */
+
+@media (max-width: 600px) {
+    body {
+        padding-top: 60px;
+    }
+    .site-header {
+        padding: 10px;
+    }
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    .search-box {
+        flex-direction: row;
+        max-width: 100%;
+    }
+    .screen2 {
+        margin-top: 6rem;
+    }
+    .txt {
+        font-size: 1.2rem;
+    }
+    .screen3 p {
+        font-size: 1.3rem;
+    }
+    .con7 {
+        margin: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .con4 {
+        flex-direction: column;
+        /* stack images vertically */
+        align-items: center;
+        /* center images */
+        padding-left: 0;
+        /* remove desktop padding */
+        gap: 1.5rem;
+        /* add space between images */
+    }
+    .con4 img {
+        width: 90%;
+        /* make images scale nicely */
+        height: 300px;
+        /* keep aspect ratio */
+    }
+    .screen4 p {
+        font-size: 1.2rem;
+        /* slightly smaller text on mobile */
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .con5 {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+        gap: 1.5rem;
+    }
+    .con5 img {
+        width: 90%;
+        height: 100%;
+    }
+    .screen5 p {
+        font-size: 1.2rem;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .con6 {
+        flex-direction: column;
+        align-items: center;
+        padding-left: 0;
+        gap: 1.5rem;
+    }
+    .con6 img {
+        width: 90%;
+        height: 100%;
+    }
+    .screen6 p {
+        font-size: 1.2rem;
+        margin-top: 2rem;
+        margin-bottom: 2rem;
+    }
+    .screen7 {
+        font-size: 1rem;
+    }
+    .con7 {
+        max-width: 100%;
+    }
+    .con7 {
+        text-align: center;
+        margin: 0;
+    }
+}
